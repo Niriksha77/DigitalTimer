@@ -1,0 +1,132 @@
+.container{
+    text-align: center;
+    background-image: linear-gradient(#c2cec0,#7fa4b5);
+    padding: 10px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:75vh;
+
+}
+
+.Controlbuttons{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 20px;
+
+}
+
+.Valuebuttons{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 20px;
+}
+
+button:hover {
+    background-color: #1ae235;
+    color:rgb(0, 0, 0);
+}
+
+.overall{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:space-between;
+    width:100%;
+    max-width: 500px;
+}
+
+.buttons{
+    display:flex;
+    flex-direction: row;
+}
+
+.timerpara{
+    font-size: 12px;
+    color: #333;    
+}
+
+.timercontainer{
+    font-family: 'Times New Roman', Times, serif;
+    color:hsl(26, 74%, 49%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    background: #f4f4f4;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 30px;
+    border-radius: 100%;
+    border-style: groove;
+    inset: 0px;
+    filter: drop-shadow(0 0 10px rgba(223, 109, 39, 0.579));
+    opacity: 0.9;
+    animation: waves 2s ease-out infinite;
+}
+
+@keyframes waves {
+    0% {
+        box-shadow: 
+            0 0 0 10px rgba(18, 235, 255, 0.7),
+            0 0 0 20px rgba(227, 245, 62, 0.888),
+            0 0 0 30px rgba(223, 109, 39, 0.7);
+    }
+    50% {
+        box-shadow: 
+            0 0 0 20px rgba(18, 235, 255, 0.7),
+            0 0 0 30px rgba(227, 245, 62, 0.888),
+            0 0 0 40px rgba(223, 109, 39, 0.7);
+    }
+    100% {
+        box-shadow: 
+            0 0 0 10px rgba(18, 235, 255, 0.7),
+            0 0 0 20px rgba(227, 245, 62, 0.888),
+            0 0 0 30px rgba(223, 109, 39, 0.7);
+    }
+}
+
+.head3{
+    font-size: 18px;
+    color: hsl(253, 48%, 46%);
+    text-decoration: underline;
+    font-style: italic;
+    font-weight: bold;
+
+}
+
+.head1{
+    font-size: 32px;
+    color: hsl(21, 75%, 52%);
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.head4{
+    font-size: 24px;
+    color: hsl(0, 41%, 19%);
+    font-weight: bold;
+}
+
+.buttonContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid hsl(26, 74%, 49%);
+    box-shadow: inset 0 0 10px rgba(223, 109, 39, 0.3), 0 0 15px rgba(223, 109, 39, 0.5);
+    border-radius: 15px;
+    padding: 20px;
+}
